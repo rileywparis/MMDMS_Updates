@@ -527,5 +527,16 @@
       "Added print charts button to reporting screen",
       "Added meter message button to manual entries"
     ]
+  },
+  {
+    "version": "1.4.19",
+    "date": "2026-09-10",
+    "notes": [
+      "Fixed payments flashing when empty (again?)",
+      "Fixed payments from being hidden if not viewed within 10 days",
+      "Fixed account balance file not being uploaded daily to EMyBill",
+      "Fixed QuickBooks lock occurring after update",
+      "Made the Preview Bills 'Remove Row' confirmation more aggressive"
+    ]
   }
 ]
