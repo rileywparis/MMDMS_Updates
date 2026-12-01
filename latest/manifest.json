@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "appVersion": "1.4.19",
-  "generatedUtc": "2026-09-10T04:19:31Z",
+  "appVersion": "1.4.20",
+  "generatedUtc": "2026-12-01T16:09:22Z",
   "filesBasePath": "latest/files/",
   "files": [
     {
@@ -18,8 +18,8 @@
     },
     {
       "path": "changelog.json",
-      "sha256": "d264b0dec0b44400cbf42b46bd9bb19953e80235f7e1f2e481bc8081a8f15dfa",
-      "size": 19921,
+      "sha256": "41fb1ca63a7cea88ae67176ae0f3c2e727acc842ffa19d546dabfd59269342e6",
+      "size": 20533,
       "mode": "overwrite"
     },
     {
@@ -750,14 +750,14 @@
     },
     {
       "path": "MuniBridge.exe",
-      "sha256": "0b9c057a6b4f173193a1f027def5b116991e8382df0a1f2e0203f2c7774412fc",
-      "size": 3072512,
+      "sha256": "db35e2f270959367535a967aee1291ddd30cc52e707dd0a387f9996ca969e40c",
+      "size": 3103232,
       "mode": "overwrite"
     },
     {
       "path": "MuniBridge.exe.config",
-      "sha256": "62cf35b086c2c7e6b5042377e1774b0a8070ba0ed0188c3c5746845225837360",
-      "size": 8006,
+      "sha256": "617308115255d5510bc2ab5895cc3e1cebd9e7c228c2711ad951d99772b1b908",
+      "size": 8125,
       "mode": "overwrite"
     },
     {
@@ -971,6 +971,12 @@
       "mode": "overwrite"
     },
     {
+      "path": "Reporting/RDLC/MailingLabels.rdlc",
+      "sha256": "a4fd58034860ebcb9bf656b157e8c185829bb4503df973c3349ad64d1c4de66c",
+      "size": 8194,
+      "mode": "overwrite"
+    },
+    {
       "path": "Reporting/RDLC/OpenBalance.rdlc",
       "sha256": "7764999c4cd7d35f5a382bdfe3ac8ee0a17917fb3388010bbf17a5bc07febeae",
       "size": 29201,
@@ -984,8 +990,8 @@
     },
     {
       "path": "Reporting/RDLC/PostcardInvoices4up.rdlc",
-      "sha256": "500a6d26ba86da2cc7a31cbc4f6d217c2f17409e290cfe56b510d6f49dacf9bf",
-      "size": 7736060,
+      "sha256": "89e52954320d798657d0d2c14e67acaef8a414009fa01f88fca257fcd3765617",
+      "size": 7735956,
       "mode": "overwrite"
     },
     {
@@ -1296,7 +1302,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "cc399ef150b39d64afc69cdc4d6907acee16002a0aeba41a45067a541c5c4009",
+      "sha256": "7a10cbccefac5a1051d8aae0c89f72304a1f4e736c86adefb7765ee4d2c98e4b",
       "size": 101,
       "mode": "overwrite"
     },

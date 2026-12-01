@@ -538,5 +538,19 @@
       "Fixed QuickBooks lock occurring after update",
       "Made the Preview Bills 'Remove Row' confirmation more aggressive"
     ]
+  },
+  {
+    "version": "1.4.20",
+    "date": "2026-12-01",
+    "notes": [
+      "Added transfer invoice feature (Right-click on invoice in 'Both' tab)",
+      "Added mailing labels printout (Under Mass Message System in Settings)",
+      "Improved notes box typing experience (Character count + auto-scroll)",
+      "Removed billing file upload block from incoming payments",
+      "Fixed postcard formatting shift on right side",
+      "Fixed false-positive rate code error",
+      "Fixed accounts not being sorted by account number on startup",
+      "Fixed printer preference not saving"
+    ]
   }
 ]
